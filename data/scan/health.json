@@ -1,13 +1,13 @@
 {
   "resort": "dlr",
-  "run_at": "2026-11-29T22:41:11Z",
+  "run_at": "2026-11-30T09:53:10Z",
   "lookback_days": 180,
   "sources": {
     "anaheim-accela": {
       "ok": true,
-      "records": 289,
-      "note": "10 searches across Building/Fire/Planning x 7 streets; PARTIAL, skipped 4: Building/HARBOR 2026-09-30, Building/HARBOR 2026-10-30, Building/MAGIC 2026-06-02, Building/MAGIC 2026-07-02; stopped early after 4 failed searches in a row (Accela search for MAGIC returned no result grid)",
-      "seconds": 264
+      "records": 288,
+      "note": "10 searches across Building/Fire/Planning x 7 streets; PARTIAL, skipped 4: Building/HARBOR 2026-10-01, Building/HARBOR 2026-10-31, Building/MAGIC 2026-06-03, Building/MAGIC 2026-07-03; stopped early after 4 failed searches in a row (Accela search for MAGIC returned no result grid)",
+      "seconds": 270
     }
   }
 }
