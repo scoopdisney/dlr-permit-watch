@@ -1,11 +1,8 @@
-NEW  anaheim-accela  BLD2026-05931  11/25/2026  Plan Review  DCA - Substation #210/BOH - Electrical: Install (2) 200 amp temp meters and a 75 kva transformer.
-NEW  anaheim-accela  BLD2026-05914  11/25/2026  Plan Review  DLR - Fantasyland Theater - Electrical: New conduit run and relocation of (1) subpanel.
-NEW  anaheim-accela  BLD2026-05913  11/24/2026  Plan Review  DLR - West Service Area/BOH - Accessory Building: 127 sq ft structure to house new boiler unit and associated equipment. With mechanical and electrical.
-STATUS  anaheim-accela  BLD2026-05603  Issued -> Finaled  Electrical to support DLR - Mickey's Toontown - Mickey and Minnie's Runaway Railway - Tenant Improvement. REF:BLD2026-04708
-DETAIL  anaheim-accela  BLD2026-03191  description changed: DCA - Grizzly Peak - Rushin' River Outfitters - Tenant Improvement: Replace boiler, expansion tank and pumps. Install ceiling mounted pump. Relocate eyewash station. With electrical, mechanical and plumbing.
-STATUS  anaheim-accela  BLD2026-04070  Ready to Issue -> Issued  DCA - Redwood Creek Trail - Holiday - Miscellaneous: Install (1) stage with ramp. (11/08/26 thru 01/06/27)
-STATUS  anaheim-accela  BLD2026-03294  Issued -> Finaled  DLR - Ball Cast Member Lot - Demolition: 50 sq ft security booth with foundation to be removed and utilities to be capped.
-STATUS  anaheim-accela  BLD2026-05119  Issued -> Finaled  Electrical to support DLR - Ball Cast Member Lot - Accessory Building. REF:BLD2026-03329
-NEW  anaheim-accela  BLD2026-05909  11/24/2026  Ready to Issue  Electrical to support DLR - North Service Area - Team Disney - Tenant Improvement. REF BLD2026-05708
-STATUS  anaheim-accela  BLD2026-05708  Plan Review -> Issued  DLR - North Service Area - Team Disney - Tenant Improvement: 4,542 sq. ft. to reconfigure existing office with new cubicles. With electrical.
-NEW  anaheim-accela  PAZ2026-00693  11/24/2026  In Review  Disneyland Resort
+NEW  anaheim-accela  BLD2025-04989-REV02  12/01/2026  Plan Review  DTD - Building D - Trade Only: Electrical, mechanical and plumbing for installation of gas and water piping for additional flow sensors.
+NEW  anaheim-accela  BLD2025-01654-REV04  12/01/2026  Plan Review  DTD - Pump Room - 434E - Area Development: Install new underground vault to re-route existing underground utility lines that support existing fountain. With mechanical, electrical and plumbing.
+NEW  anaheim-accela  BLD2026-05958  12/01/2026  Plan Review  DTD - Area Development - Miscellaneous: 200 ln ft x 10 ft tall privacy walls. Modify underground electrical and plumbing. Lift and remove unmanned shipping container and stage.
+STATUS  anaheim-accela  BLD2026-05558  Plan Review -> Ready to Issue  DLR - CONF
+STATUS  anaheim-accela  BLD2026-04486  Plan Review -> Issued  DLR - North Service Area - Tenant Improvement: Install interim (2) compressors, (2) air dryers, (1) transformer, (2) subpanel on concrete pad. With electrical and plumbing. (BLD2026-04487)
+NEW  anaheim-accela  BLD2026-05955  12/01/2026  Plan Review  DCA - Hyperion Theater - Miscellaneous: Install suspended holiday themed element attached to existing columns.
+DETAIL  anaheim-accela  BLD2026-05914  description changed: DLR - Fantasyland Theater - Electrical: Install new quad receptacles.
+NEW  anaheim-accela  BLD2026-03191-REV01  12/01/2026  Plan Review  DCA - Grizzly Peak - Rushin' River Outfitters - Tenant Improvement: Replace boiler, expansion tank and pumps. Install ceiling mounted pump. Relocate eyewash station. With electrical, mechanical and plumbing.
