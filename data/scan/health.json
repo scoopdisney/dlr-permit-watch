@@ -1,13 +1,13 @@
 {
   "resort": "dlr",
-  "run_at": "2026-12-02T15:38:19Z",
+  "run_at": "2026-12-03T18:11:53Z",
   "lookback_days": 180,
   "sources": {
     "anaheim-accela": {
       "ok": true,
-      "records": 488,
+      "records": 486,
       "note": "126 searches across Building/Fire/Planning x 7 streets",
-      "seconds": 243
+      "seconds": 287
     }
   }
 }

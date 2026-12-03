@@ -1,8 +1,8 @@
-NEW  anaheim-accela  BLD2025-04989-REV02  12/01/2026  Plan Review  DTD - Building D - Trade Only: Electrical, mechanical and plumbing for installation of gas and water piping for additional flow sensors.
-NEW  anaheim-accela  BLD2025-01654-REV04  12/01/2026  Plan Review  DTD - Pump Room - 434E - Area Development: Install new underground vault to re-route existing underground utility lines that support existing fountain. With mechanical, electrical and plumbing.
-NEW  anaheim-accela  BLD2026-05958  12/01/2026  Plan Review  DTD - Area Development - Miscellaneous: 200 ln ft x 10 ft tall privacy walls. Modify underground electrical and plumbing. Lift and remove unmanned shipping container and stage.
-STATUS  anaheim-accela  BLD2026-05558  Plan Review -> Ready to Issue  DLR - CONF
-STATUS  anaheim-accela  BLD2026-04486  Plan Review -> Issued  DLR - North Service Area - Tenant Improvement: Install interim (2) compressors, (2) air dryers, (1) transformer, (2) subpanel on concrete pad. With electrical and plumbing. (BLD2026-04487)
-NEW  anaheim-accela  BLD2026-05955  12/01/2026  Plan Review  DCA - Hyperion Theater - Miscellaneous: Install suspended holiday themed element attached to existing columns.
-DETAIL  anaheim-accela  BLD2026-05914  description changed: DLR - Fantasyland Theater - Electrical: Install new quad receptacles.
-NEW  anaheim-accela  BLD2026-03191-REV01  12/01/2026  Plan Review  DCA - Grizzly Peak - Rushin' River Outfitters - Tenant Improvement: Replace boiler, expansion tank and pumps. Install ceiling mounted pump. Relocate eyewash station. With electrical, mechanical and plumbing.
+NEW  anaheim-accela  BLD2026-05975  12/02/2026  Ready to Issue  Electrical to support GCH - Landscape Rehab - Area Development. REF BLD2026-03865
+STATUS  anaheim-accela  BLD2026-05558  Ready to Issue -> Issued  DLR - Mickey and Friends Parking Structure - Tenant Improvement: 430 sq ft shade canopy at level 1. 14 ln ft vertical barrier for levels 2-5 and 168 ln ft vertical barrier at level 6. With electrical.
+DETAIL  anaheim-accela  BLD2026-05558  description changed: DLR - Mickey and Friends Parking Structure - Tenant Improvement: 430 sq ft shade canopy at level 1. 14 ln ft vertical barrier for levels 2-5 and 168 ln ft vertical barrier at level 6. With electrical.
+STATUS  anaheim-accela  BLD2025-04584-REV30  Plan Review -> Closed  DCA - 760 Block/BLDG #761 - New Commercial Construction: 110,757 sq. ft. attraction building with restrooms, offices and breakroom. Construct 3,425 sq. ft. of canopies and (9) awnings.
+STATUS  anaheim-accela  BLD2026-04964  Issued -> Finaled  DCA - Hollywood Backlot - Miscellaneous: Install (2) pergolas with post-installed anchors. (11/13/26 thru 01/08/27)
+STATUS  anaheim-accela  BLD2026-05914  Plan Review -> Issued  DLR - Fantasyland Theater - Electrical: Install new quad receptacles.
+NEW  anaheim-accela  BLD2025-05680-REV03  12/02/2026  Plan Review  DTD - Lilo Parking Lot - Site Work: Replace light fixtures for (7) existing light poles, install (4) new light poles and new gate arm with associated electrical. Restripe and new curb ramps.
+STATUS  anaheim-accela  BLD2026-04070  Issued -> Finaled  DCA - Redwood Creek Trail - Holiday - Miscellaneous: Install (1) stage with ramp. (11/08/26 thru 01/06/27)
