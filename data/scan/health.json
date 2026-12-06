@@ -1,13 +1,13 @@
 {
   "resort": "dlr",
-  "run_at": "2026-12-06T08:53:15Z",
+  "run_at": "2026-12-06T18:44:05Z",
   "lookback_days": 180,
   "sources": {
     "anaheim-accela": {
       "ok": true,
       "records": 359,
       "note": "15 searches across Building/Fire/Planning x 7 streets; PARTIAL, skipped 4: Building/MAGIC 2026-09-07, Building/MAGIC 2026-10-07, Building/MAGIC 2026-11-06, Building/KATELLA 2026-06-09; stopped early after 4 failed searches in a row (Accela search for KATELLA returned no result grid)",
-      "seconds": 273
+      "seconds": 275
     }
   }
 }
