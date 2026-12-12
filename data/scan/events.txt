@@ -1,1 +1,12 @@
-NEW  anaheim-accela  BLD2025-06587-REV01  12/10/2026  Plan Review  DLR - East Esplanade - Site Work: 5,226 sq ft canopy and 134 ln. ft. x 8 ft. high fence. With electrical.
+STATUS  anaheim-accela  BLD2026-03264  Issued -> Finaled  DCA - Avengers Campus/Guest RR - Tenant Improvement: Replace boiler unit and pump with supports for ceiling suspended equipment and anchoring. With mechanical, electrical and plumbing.
+STATUS  anaheim-accela  BLD2026-04250  Issued -> Finaled  Mechanical and Plumbing to support DCA - Avengers Campus/Guest RR - Tenant Improvement. REF:BLD2026-03264
+NEW  anaheim-accela  BLD2026-06180  12/11/2026  Plan Review  DLR - Indiana Jones/BLDG #2501 - Tenant Improvement: 2,464 sq ft to create storage under Indiana Jones attraction. With electrical and mechanical.
+STATUS  anaheim-accela  BLD2026-03192  Issued -> Finaled  DCA - Grizzly Peak - Humphrey's Service & Supplies - Tenant Improvement: Replace boiler, expansion tank and pumps anchored to new pad with associated electrical, mechanical and plumbing. Relocate eye wash station.
+STATUS  anaheim-accela  BLD2026-03191  Issued -> Finaled  DCA - Grizzly Peak - Rushin' River Outfitters - Tenant Improvement: Replace boiler, expansion tank and pumps. Install ceiling mounted pump. Relocate eyewash station. With electrical, mechanical and plumbing.
+STATUS  anaheim-accela  BLD2026-03182  Issued -> Finaled  DCA - Grizzly Peak - Tenant Improvement: Replace boiler, pump and water heater anchored to existing pads with associated electrical, mechanical and plumbing.
+STATUS  anaheim-accela  BLD2026-03049  Issued -> Finaled  DCA - Ramone's House of Body Art - Tenant Improvement: Replace boiler unit and pump with anchoring for ground mounted and suspended equipment. With mechanical, electrical and plumbing.
+STATUS  anaheim-accela  BLD2026-04242  Issued -> Finaled  Mechanical and Plumbing to support DCA - Grizzly Peak - Tenant Improvement. REF:BLD2026-03182
+STATUS  anaheim-accela  BLD2026-04004  Issued -> Finaled  Mechanical and Plumbing to support DCA - Aunt Cass Cafe - Tenant Improvement. REF:BLD2026-03051
+STATUS  anaheim-accela  BLD2026-04007  Issued -> Finaled  Mechanical and Plumbing to support DCA - Ramone's House of Body Art - Tenant Improvement. REF:BLD2026-03049
+STATUS  anaheim-accela  BLD2026-04682  Issued -> Finaled  Mechanical and Plumbing to support DCA - Grizzly Peak - Rushin' River Outfitters - Tenant Improvement. REF:BLD2026-03191
+STATUS  anaheim-accela  BLD2026-04681  Issued -> Finaled  Mechanical and Plumbing to support DCA - Grizzly Peak - Humphrey's Service & Supplies - Tenant Improvement. REF BLD2026-03192
