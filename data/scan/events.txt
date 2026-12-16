@@ -1,1 +1,2 @@
-STATUS  anaheim-accela  BLD2026-06033  Ready to Issue -> Issued  DCA - SF Workplace/Embarcadero Gifts - Electrical: Modify electrical and disconnect to parade lift.
+STATUS  anaheim-accela  BLD2025-02867-REV03  Plan Review -> Closed  DCA - Site Development - Disneyland Dr. - Site Work: Replace perimeter fence with new 727 ln. ft. x 16 ft. high fence and 21 ln. ft. x 16 ft. high gate. With electrical.
+STATUS  anaheim-accela  BLD2026-03719  Issued -> Finaled  DLR - Haunted Mansion - Tenant Improvement: Install ornamental metal attached to rooftop.
