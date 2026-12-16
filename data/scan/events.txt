@@ -1,2 +1,1 @@
-NEW  anaheim-accela  BLD2025-02867-REV03  12/15/2026  Plan Review  DCA - Site Development - Disneyland Dr. - Site Work: Replace perimeter fence with new 727 ln. ft. x 16 ft. high fence and 21 ln. ft. x 16 ft. high gate. With electrical.
-STATUS  anaheim-accela  BLD2026-05299  Plan Review -> Issued  DLH - Fantasy Tower - Tenant Improvement: Remove (2) air handling units, fan and ducting. Install new rooftop unit, ductwork and piping with new raised steel platform and screen walls. With electrical, mechanical and plumbing.
+STATUS  anaheim-accela  BLD2026-06033  Ready to Issue -> Issued  DCA - SF Workplace/Embarcadero Gifts - Electrical: Modify electrical and disconnect to parade lift.
