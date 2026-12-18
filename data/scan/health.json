@@ -1,13 +1,12 @@
 {
   "resort": "dlr",
-  "run_at": "2026-12-17T22:49:31Z",
+  "run_at": "2026-12-18T06:37:53Z",
   "lookback_days": 180,
   "sources": {
     "anaheim-accela": {
-      "ok": true,
-      "records": 460,
-      "note": "126 searches across Building/Fire/Planning x 7 streets",
-      "seconds": 266
+      "ok": false,
+      "error": "Accela search for DISNEYLAND returned no result grid",
+      "seconds": 242
     }
   }
 }
