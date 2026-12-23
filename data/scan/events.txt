@@ -1,0 +1,8 @@
+STATUS  anaheim-accela  BLD2026-04293  Issued -> Finaled  Plumbing to support DTD - Building CC - Tenant Improvement. REF BLD2026-03047
+NEW  anaheim-accela  BLD2025-05910-REV03  12/22/2026  Plan Review  PPH - Tenant Improvement: 3,500 sq ft to create new mechanical room from existing ground floor storage. Remove air handler unit above restroom ceiling at install in mechanical room. With electrical and mechanical.
+NEW  anaheim-accela  BLD2026-06328  12/22/2026  Plan Review  DF CONF
+NEW  anaheim-accela  BLD2025-06587-REV02  12/22/2026  Plan Review  DLR - East Esplanade - Site Work: 5,226 sq ft canopy and 134 ln. ft. x 8 ft. high fence. With electrical.
+STATUS  anaheim-accela  BLD2026-05480-REV01  Plan Review -> Closed  DLR - Haunted Mansion/BLDG #3501 - Tenant Improvement: Install 460 ln ft x 8 ft tall chain link fence throughout basement level. With electrical.
+STATUS  anaheim-accela  BLD2026-03051  Issued -> Finaled  DCA - Aunt Cass Cafe - Tenant Improvement: Replace boiler unit and pump with anchoring for ground mounted and suspended equipment. With mechanical, electrical and plumbing.
+STATUS  anaheim-accela  BLD2026-04539  Issued -> Finaled  Electrical to support DCA - Aunt Cass Cafe - Tenant Improvement. REF BLD2026-03051
+NEW  anaheim-accela  BLD2026-06341  12/22/2026  Ready to Issue  Plumbing to support DCA - Avenger's Campus - Spiderman Webslingers - Tenant Improvement. REF:BLD2026-04797
