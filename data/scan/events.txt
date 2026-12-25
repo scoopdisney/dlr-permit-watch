@@ -1,2 +1,2 @@
-STATUS  anaheim-accela  BLD2026-05788  Plan Review -> Issued  DCA - 500 Block/BLDG #560 - Miscellaneous: Install temporary shoring for over-excavation.
-STATUS  anaheim-accela  BLD2026-04707  Issued -> Finaled  DLR - North Service Area - Tenant Improvement: Install (6) prefabricated pods at first and second floor. Pods connected to existing electrical.
+NEW  anaheim-accela  BLD2025-04584-REV37  12/24/2026  Plan Review  DCA - 760 Block/BLDG #761 - New Commercial Construction: 110,757 sq. ft. attraction building with restrooms, offices and breakroom. Construct 3,425 sq. ft. of canopies and (9) awnings.
+STATUS  anaheim-accela  BLD2026-06081  Plan Review -> Ready to Issue  DLR - Herbie Bridge - Miscellaneous: Replace section of steel beam at existing bridge.
