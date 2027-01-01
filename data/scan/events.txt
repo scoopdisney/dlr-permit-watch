@@ -1,5 +1,0 @@
-STATUS  anaheim-accela  BLD2026-06210  Plan Review -> Issued  DCA - Parade Building - Tenant Improvement: Structural modifications to existing exterior stairs.
-DETAIL  anaheim-accela  BLD2026-06210  description changed: DCA - Parade Building - Tenant Improvement: Structural modifications to existing exterior stairs.
-STATUS  anaheim-accela  BLD2026-03178  Plan Review -> Ready to Issue  DF CONF
-STATUS  anaheim-accela  BLD2026-04317  Issued -> Finaled  Plumbing and Mechanical to support DLR - Westsider Grill/Dressing Rooms - Tenant Improvement. REF BLD2026-03478
-STATUS  anaheim-accela  PAZ2026-00741  Received -> In Review  Disneyland Resort
